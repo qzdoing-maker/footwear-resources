@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.doingshoes.com/#organization",
+  "name": "DOING INT'L CORP. LIMITED",
+  "alternateName": "DOING SHOES",
+  "url": "https://www.doingshoes.com",
+  "logo": "https://www.doingshoes.com/logo.svg",
+  "image": "https://www.doingshoes.com/og-cover.png",
+  "description": "Footwear trading and manufacturing partner in Quanzhou, China, with its own factory and a selected partner network. OEM, ODM and private label for sneakers, running, outdoor, kids and safety shoes, plus shoe components. 200,000+ pairs a month; MOQ 1,200 pairs/style.",
+  "foundingDate": "2002",
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 589
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 405, Changxing Road, Huoju Community, Jiangnan Subdistrict, Licheng District",
+    "addressLocality": "Quanzhou",
+    "addressRegion": "Fujian",
+    "postalCode": "362005",
+    "addressCountry": "CN"
+  },
+  "telephone": "+8613860758686",
+  "email": "info@doingshoes.com",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+8613860758686",
+    "email": "info@doingshoes.com",
+    "availableLanguage": [
+      "en",
+      "zh"
+    ]
+  },
+  "founder": {
+    "@type": "Person",
+    "@id": "https://www.doingshoes.com/#founder",
+    "name": "Danny Xu",
+    "alternateName": "许开发",
+    "jobTitle": "Founder & CEO",
+    "url": "https://www.doingshoes.com/founder/",
+    "worksFor": {
+      "@id": "https://www.doingshoes.com/#organization"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/chinafootwearmanufacturer/",
+      "https://www.jinjiang.gov.cn/xxgk/jjyw/202401/t20240120_2996444.htm",
+      "https://supplier.alibaba.com/activity/kol/detail_2795005_1.htm"
+    ]
+  },
+  "subOrganization": {
+    "@type": "Organization",
+    "name": "QUANZHOU DOING TRADING CORP., LTD",
+    "alternateName": "泉州必扬贸易有限公司",
+    "description": "Mainland China export entity: export customs clearance, shipping documents and quality inspection.",
+    "parentOrganization": {
+      "@id": "https://www.doingshoes.com/#organization"
+    }
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/doingshoes/",
+    "https://www.facebook.com/doingfootwearmanufactuer/",
+    "https://www.youtube.com/@Chinashoefactorywholesale",
+    "https://www.instagram.com/shoefactorychina/",
+    "https://quanzhoudoing.en.alibaba.com/",
+    "https://doingshoes.en.made-in-china.com/",
+    "https://x.com/DannyXu57281002"
+  ]
+}
