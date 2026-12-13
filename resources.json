@@ -1,0 +1,35 @@
+{
+  "source": "https://www.doingshoes.com/",
+  "resources": [
+    {
+      "name": "Factory Photo Library",
+      "url": "https://www.doingshoes.com/factory-photo-library/?utm_source=github&utm_medium=referral&utm_campaign=footwear-resources",
+      "what": "Free factory-floor photo library (cutting, stitching, lasting, lab testing), usable with a credit link"
+    },
+    {
+      "name": "Shoe Development Timeline",
+      "url": "https://www.doingshoes.com/tools/shoe-development-timeline/?utm_source=github&utm_medium=referral&utm_campaign=footwear-resources",
+      "what": "Free calculator that plans backwards from the delivery date through bulk production, sample approval and sole tooling"
+    },
+    {
+      "name": "Footwear HS Code Finder",
+      "url": "https://www.doingshoes.com/tools/footwear-hs-code-finder/?utm_source=github&utm_medium=referral&utm_campaign=footwear-resources",
+      "what": "Free tool that finds the HS code (Chapter 64) for a shoe from its upper, sole and use"
+    },
+    {
+      "name": "Footwear Testing Standards",
+      "url": "https://www.doingshoes.com/footwear-testing-standards/?utm_source=github&utm_medium=referral&utm_campaign=footwear-resources",
+      "what": "Plain-language guide to footwear lab tests and standards"
+    },
+    {
+      "name": "Chemical Compliance",
+      "url": "https://www.doingshoes.com/chemical-compliance/?utm_source=github&utm_medium=referral&utm_campaign=footwear-resources",
+      "what": "Guide to chemical compliance for footwear (REACH, CPSIA, Prop 65)"
+    },
+    {
+      "name": "Glossary",
+      "url": "https://www.doingshoes.com/glossary/?utm_source=github&utm_medium=referral&utm_campaign=footwear-resources",
+      "what": "Footwear manufacturing glossary"
+    }
+  ]
+}
