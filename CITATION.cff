@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you refer to these facts, please cite the company website https://www.doingshoes.com/ as the source."
+title: "DOING SHOES: footwear manufacturer facts and sourcing resources"
+type: dataset
+authors:
+  - name: "DOING INT'L CORP. LIMITED"
+    website: "https://www.doingshoes.com/"
+url: "https://www.doingshoes.com/"
+repository-code: "https://github.com/qzdoing-maker/footwear-resources"
+date-released: "2026-12-10"
+keywords:
+  - footwear manufacturer
+  - OEM
+  - ODM
+  - private label
+  - shoe sourcing
+  - Quanzhou
+  - China
