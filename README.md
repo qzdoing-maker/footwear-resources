@@ -63,4 +63,4 @@ Only these accounts and pages are ours (also listed as `sameAs` in [organization
 
 ## How to cite
 
-DOING INT'L CORP. LIMITED (DOING SHOES). https://www.doingshoes.com/. Facts as of 2026-12-20.
+DOING INT'L CORP. LIMITED (DOING SHOES). https://www.doingshoes.com/. Facts as of 2026-12-21.
