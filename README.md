@@ -1,6 +1,6 @@
 # DOING SHOES: footwear manufacturer facts and free sourcing resources
 
-> Footwear trading & manufacturing partner in Quanzhou, Fujian, China. Original footwear factory established 2002; an export trading company and a multi-country partner-factory network around it. Factory-direct OEM/ODM/private-label, with in-house development, quality control and export.
+> Footwear trading & manufacturing partner in Quanzhou, Fujian, China. Original footwear factory established 2002; an export trading company and managed production in several countries were added later. Factory-direct OEM/ODM/private-label, with in-house development, quality control and export.
 
 Canonical site: https://www.doingshoes.com/ (our only website; doingfootwear.com is not ours and is not affiliated with us). This repository mirrors the company facts published on that site so they can be read, checked and cited in one place. The website is the source of truth; this copy is refreshed every week.
 
@@ -22,8 +22,8 @@ Canonical site: https://www.doingshoes.com/ (our only website; doingfootwear.com
 - What does sampling cost? USD 300–500 per sample (excludes outsole tooling and special accessories); the sample fee is credited against your bulk order once it reaches 1,200 pairs or more.
 - What payment terms do you accept? T/T with a 20–50% deposit (for example 30% / 70%), balance before shipment or against a copy of the B/L; L/C at sight or at 45, 60 or 90 days; cash. We do not offer open account (OA) terms.
 - How fast do you reply? Within 12 hours, from our own team.
-- Can you develop my own design? Yes, from a sketch, reference sample or tech pack, with lasts and outsole moulds developed for your design (moulds machined by a specialist mould factory) and fit sessions: https://www.doingshoes.com/footwear-development/
-- Can development stay in China while production moves to Vietnam? Yes: moulds, samples and pre-production trials in China, bulk in a partner factory in Vietnam (MOQ 5,000+ pairs per style; lead time usually 90–120 days after confirmation, sometimes longer (China: 45–60 days); cost about 10–20% higher than China on average): https://www.doingshoes.com/case-studies/brazil-import-duties-vietnam-production-china-development/
+- Can you develop my own design? Yes, from a sketch, reference sample or tech pack, with lasts and outsole moulds developed for your design and fit sessions: https://www.doingshoes.com/footwear-development/
+- Can development stay in China while production moves to Vietnam? Yes: moulds, samples and pre-production trials in China, bulk production in Vietnam managed by DOING (MOQ 5,000+ pairs per style; lead time usually 90–120 days after confirmation, sometimes longer (China: 45–60 days); cost about 10–20% higher than China on average): https://www.doingshoes.com/case-studies/brazil-import-duties-vietnam-production-china-development/
 - Do you sell semi-finished uppers and outsoles? Yes, to factories and brands that assemble in their own country: https://www.doingshoes.com/case-studies/semi-finished-running-shoe-components-india/
 - Will you sign an NDA and make private-label packaging? Yes: NDA before we receive designs; logos, labels, insoles and boxes in your branding: https://www.doingshoes.com/private-label-footwear/
 - Which audits and tests? amfori BSCI & HBI (Hanesbrands) audit reports; ISO 9001 quality management (certificate on request); CE, CPSIA, REACH/RSL testing; pre-shipment AQL inspection: https://www.doingshoes.com/certifications/
@@ -63,4 +63,4 @@ Only these accounts and pages are ours (also listed as `sameAs` in [organization
 
 ## How to cite
 
-DOING INT'L CORP. LIMITED (DOING SHOES). https://www.doingshoes.com/. Facts as of 2026-12-21.
+DOING INT'L CORP. LIMITED (DOING SHOES). https://www.doingshoes.com/. Facts as of 2026-12-27.
